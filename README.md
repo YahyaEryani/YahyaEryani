@@ -18,13 +18,6 @@ I'm a software engineer working across AI and full-stack development, mostly in 
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,tailwind,cloudflare,postgres,docker,git,linux&perline=12" alt="Tech stack" />
 </p>
 
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YahyaEryani&show_icons=true&hide_border=true&theme=github_dark&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahyaEryani&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages" />
-</p>
-
 ### 📫 Get in touch
 
 <a href="https://www.linkedin.com/in/yahya-al-eryani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
