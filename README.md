@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/YahyaEryani">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Software+engineer+building+AI+agents;Full-stack+TypeScript+%2B+Python;Based+in+Espoo%2C+Finland&font=Fira+Code&center=true&width=480&height=40&color=58A6FF&vCenter=true&pause=1200&size=20" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Software+engineer+building+AI+agents;Full-stack+TypeScript+%2B+Python&font=Fira+Code&center=true&width=480&height=40&color=58A6FF&vCenter=true&pause=1200&size=20" alt="Typing intro" />
   </a>
 </p>
 
@@ -10,7 +10,6 @@ I'm a software engineer working across AI and full-stack development, mostly in 
 
 - 🔭 Currently exploring AI agents and LLM-powered tools
 - 🌱 Always learning, from backend services to ML experiments
-- 📍 Espoo, Finland
 
 ### 🛠️ Tech I use
 
